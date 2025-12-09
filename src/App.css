@@ -1,0 +1,7 @@
+/* App specific styles if needed, otherwise rely on index.css utilities */
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
